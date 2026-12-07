@@ -82,6 +82,10 @@ Settings → Connectors → Advanced → Developer mode → Add MCP server, URL 
 }
 ```
 
+## Try it on Glama
+
+TinTin is listed on [Glama](https://glama.ai/mcp/connectors/com.tintin-x/tryon). There you can browse the server's tools and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before connecting it to your own client.
+
 ## First prompts (free tier, no key)
 
 - "Audit my store mystore.com for stale and off-season listing photos."
